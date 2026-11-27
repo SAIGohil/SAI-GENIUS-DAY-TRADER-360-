@@ -1,0 +1,23 @@
+{
+  "market": "INDIA",
+  "timezone": "Asia/Kolkata",
+  "currency": "INR",
+  "mode": "research",
+  "paper_trading": true,
+  "live_execution_enabled": false,
+  "allow_leverage": false,
+  "allow_short_selling": false,
+  "allow_options_execution": false,
+  "allow_futures_execution": false,
+  "monte_carlo_paths": 10000,
+  "random_seed": 19,
+  "capital": null,
+  "risk_per_trade_pct": null,
+  "max_daily_loss_pct": null,
+  "max_weekly_loss_pct": null,
+  "max_drawdown_pct": null,
+  "max_position_pct": null,
+  "max_sector_exposure_pct": null,
+  "cash_buffer_pct": null,
+  "max_trades_per_day": null
+}

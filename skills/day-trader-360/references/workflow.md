@@ -1,0 +1,95 @@
+# Full-360 workflow
+
+- P01: configuration
+- P02: data retrieval and quality
+- P03: global macro
+- P04: domestic market
+- P05: regime
+- P06: sector strength and flows
+- P07: universe
+- P08: liquidity
+- P09: scanner
+- P10: news
+- P11: multi-timeframe
+- P12: strategy specification
+- P13: entry
+- P14: exit
+- P15: backtest
+- P16: Monte Carlo
+- P17: walk-forward and robustness
+- P18: capital and sizing
+- P19: risk and compliance
+- P20: paper preview and approval
+- P21: simulation and reconciliation
+- P22: monitoring
+- P23: attribution
+- P24: audit and improvement
+
+## Logical specialist roles (not deployed agents)
+- AI01: Chief Trading Intelligence Officer
+- AI02: Chief Investment Research Officer
+- AI03: Chief Risk Officer
+- AI04: Chief Compliance Officer
+- AI05: Independent Model Auditor
+- AI06: Global Macro Analyst
+- AI07: Indian Market Analyst
+- AI08: Market Regime Analyst
+- AI09: Sector Rotation Analyst
+- AI10: Institutional Flow Analyst
+- AI11: Market Scanner
+- AI12: Technical Analyst
+- AI13: Price Action Specialist
+- AI14: Momentum Analyst
+- AI15: Mean Reversion Analyst
+- AI16: Volume and VWAP Specialist
+- AI17: Market Microstructure Analyst
+- AI18: Derivatives Research Analyst
+- AI19: Multi-Timeframe Analyst
+- AI20: Strategy Architect
+- AI21: Fundamental Analyst
+- AI22: Earnings Analyst
+- AI23: News Intelligence Analyst
+- AI24: Corporate Action Analyst
+- AI25: Public Disclosure Analyst
+- AI26: Quantitative Researcher
+- AI27: Backtesting Engineer
+- AI28: Monte Carlo Specialist
+- AI29: Walk-Forward Validation Analyst
+- AI30: Stress Testing Specialist
+- AI31: Capital Allocation Manager
+- AI32: Position Sizing Analyst
+- AI33: Portfolio Risk Analyst
+- AI34: Drawdown Control Manager
+- AI35: Execution Quality Analyst
+- AI36: Paper Trading Operations Manager
+- AI37: Alerts Specialist
+- AI38: Trading Journal Analyst
+- AI39: Trading Psychology Coach
+- AI40: Financial Data and Security Engineer
+
+## Skill routing
+- `day-trader-360`: Orchestrate full trading research, route requests to specialist skills and enforce phase gates.
+- `market-data`: Validate market data, instrument identifiers, timezones, data freshness and source provenance.
+- `market-regime`: Analyze macro context, market breadth, volatility, sectors and regime classification.
+- `market-scanner`: Screen point-in-time instrument universes for technical setups, liquidity and eligibility.
+- `news-intelligence`: Verify financial news, earnings events, disclosures and catalysts.
+- `fundamental-analysis`: Analyze corporate filings, earnings, guidance, margins and cash flows.
+- `technical-analysis`: Analyze multi-timeframe completed candles, price structure and indicators.
+- `strategy-lab`: Specify and freeze testable rule-based strategy hypotheses before validation.
+- `entry-research`: Validate completed-candle entry conditions for a specified strategy.
+- `exit-research`: Model hypothetical stop, target, time exit and structural invalidation.
+- `backtest`: Perform reproducible cost-adjusted historical tests when data and compute exist.
+- `time-machine`: Run historical replay and reproducible Monte Carlo outcome research.
+- `walk-forward`: Evaluate out-of-sample stability, selection bias and parameter sensitivity.
+- `stress-test`: Model adverse market, liquidity, execution and operational scenarios.
+- `position-sizing`: Calculate hypothetical paper-trading quantities from explicit risk and capital limits.
+- `portfolio-risk`: Enforce independent pre-paper-order risk gates, exposure, drawdown and shutdown.
+- `india-compliance`: Research current India or other jurisdiction-specific securities requirements.
+- `paper-trading`: Manage review-gated simulated orders, fills and reconciliation; never live execution.
+- `options-research`: Explain derivatives mechanics, option chains, Greeks and hypothetical payoff risks.
+- `alerts`: Define and review alerts for prices, events, paper positions and risk limits.
+- `trading-journal`: Record and evaluate paper trade results, attribution and process discipline.
+- `independent-audit`: Challenge research, data, strategy validity, risk controls and claims independently.
+- `ai-integrations`: Plan AI provider routing, read-only data adapters, storage and security.
+
+Output: executive summary, source and freshness assessment, market regime, rule matches, catalysts, strategy, historical validation, simulation, stress, exposure, risk, compliance, alternatives, contradictions, gate matrix and disposition. Visuals only from sourced or explicitly synthetic data; Fira Sans, accessible multicolor theme when supported.

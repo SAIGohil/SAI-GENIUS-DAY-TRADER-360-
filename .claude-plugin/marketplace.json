@@ -1,0 +1,14 @@
+{
+  "name": "sai-genius-marketplace",
+  "owner": {
+    "name": "SAI GENIUS"
+  },
+  "plugins": [
+    {
+      "name": "sai-genius-day-trader-360",
+      "source": "./",
+      "description": "India-first trading research, quantitative validation, paper trading and independent risk review. No live orders.",
+      "version": "1.0.0"
+    }
+  ]
+}
